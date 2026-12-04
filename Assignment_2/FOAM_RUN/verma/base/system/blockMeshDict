@@ -1,0 +1,60 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  8
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile 
+{
+    version 2.0; format ascii;    
+    class dictionary; object blockMeshDict; 
+} 
+#include "caseParameters" 
+convertToMeters 1; 
+vertices 
+(    
+	($ma $ma 0) ($a $ma 0) ($a $a 0) ($ma $a 0)
+	($mRd $mRd 0) ($Rd $mRd 0) ($Rd $Rd 0) ($mRd $Rd 0)
+	($ma $ma $H) ($a $ma $H) ($a $a $H) ($ma $a $H)    
+	($mRd $mRd $H) ($Rd $mRd $H) ($Rd $Rd $H) ($mRd $Rd $H)
+); 
+blocks 
+(    
+	hex (0 1 2 3 8 9 10 11) ($N $N $Nz) simpleGrading (1 1 1)    
+	hex (4 5 1 0 12 13 9 8) ($N $M $Nz) simpleGrading (1 1 1)    
+	hex (5 6 2 1 13 14 10 9) ($N $M $Nz) simpleGrading (1 1 1)    
+	hex (6 7 3 2 14 15 11 10) ($N $M $Nz) simpleGrading (1 1 1)    
+	hex (7 4 0 3 15 12 8 11) ($N $M $Nz) simpleGrading (1 1 1) 
+); 
+edges 
+(    
+	arc 4 5 (0 $mR 0) arc 5 6 ($R 0 0)    
+	arc 6 7 (0 $R 0) arc 7 4 ($mR 0 0)    
+	arc 12 13 (0 $mR $H) arc 13 14 ($R 0 $H)    
+	arc 14 15 (0 $R $H) arc 15 12 ($mR 0 $H)
+);
+
+boundary 
+(    
+	inlet    
+	{        
+		type patch;        
+		faces ((0 3 2 1) (4 0 1 5) (5 1 2 6)
+		       (6 2 3 7) (7 3 0 4));    	
+	}    
+	outlet    
+	{        
+		type patch;        
+		faces ((8 9 10 11) (12 13 9 8) (13 14 10 9)
+		       (14 15 11 10) (15 12 8 11));    
+	}    
+	walls    
+	{        
+		type wall;        
+		faces ((4 5 13 12) (5 6 14 13)
+		       (6 7 15 14) (7 4 12 15));
+	} 
+); 
+mergePatchPairs ();
+// ************************************************************************* //
