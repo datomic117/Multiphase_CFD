@@ -1,0 +1,1232 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  8
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 8-1ac1210412fb
+Exec   : reconstructPar -newTimes
+Date   : Dec 05 2026
+Time   : 23:02:30
+Host   : "mcfd-VirtualBox"
+PID    : 3540
+I/O    : uncollated
+Case   : /home/mcfd/FOAM_RUN/verma/runs/g155k_dt4e-4
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+
+
+Reconstructing fields for mesh region0
+
+Skipping time 0.1
+
+Skipping time 0.2
+
+Skipping time 0.3
+
+Skipping time 0.4
+
+Skipping time 0.5
+
+Skipping time 0.6
+
+Skipping time 0.7
+
+Skipping time 0.8
+
+Skipping time 0.9
+
+Skipping time 1
+
+Skipping time 1.1
+
+Skipping time 1.2
+
+Skipping time 1.3
+
+Skipping time 1.4
+
+Skipping time 1.5
+
+Skipping time 1.6
+
+Skipping time 1.7
+
+Skipping time 1.8
+
+Skipping time 1.9
+
+Skipping time 2
+
+Skipping time 2.1
+
+Time = 2.2
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.3
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.4
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.5
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.6
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.7
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.8
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 2.9
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.1
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.2
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.3
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.4
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.5
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.6
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.7
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.8
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 3.9
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.1
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.2
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.3
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.4
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.5
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.6
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.7
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.8
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 4.9
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+Time = 5
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        alphaMean.particles
+        alpha.air
+        T.air
+        alpha.particles
+        nuFric.particles
+        nut.particles
+        pMean
+        T.particles
+        p_rgh
+        p
+        pPrime2Mean
+        alphat.particles
+        Theta.particles
+        alphaPrime2Mean.particles
+
+    Reconstructing volVectorFields
+
+        UMean.particles
+        UMean.air
+        U.particles
+        U.air
+
+    Reconstructing surfaceScalarFields
+
+        phi
+        phi.air
+        phi.particles
+
+Reconstructing point fields
+
+No point fields
+
+No lagrangian fields
+
+
+End
+

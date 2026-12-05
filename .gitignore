@@ -219,3 +219,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 timestep_large_results.zip
+
+# Large solver logs (exceed GitHub 100 MB limit)
+Assignment_2/results/*/log.solver

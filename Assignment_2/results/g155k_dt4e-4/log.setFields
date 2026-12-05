@@ -1,0 +1,38 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  8
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 8-1ac1210412fb
+Exec   : setFields
+Date   : Dec 05 2026
+Time   : 02:39:26
+Host   : "mcfd-VirtualBox"
+PID    : 6121
+I/O    : uncollated
+Case   : /home/mcfd/FOAM_RUN/verma/runs/g155k_dt4e-4
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Reading setFieldsDict
+
+Setting field default values
+    Setting internal values of volScalarField alpha.air
+    Setting internal values of volScalarField alpha.particles
+
+Setting field region values
+    Adding cells with center within boxes 1((-1 -1 0) (1 1 0.45))
+    Setting internal values of volScalarField alpha.air
+    Setting internal values of volScalarField alpha.particles
+
+End
+
